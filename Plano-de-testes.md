@@ -178,8 +178,15 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 #### Casos de teste
 | Entrada | Saída Esperada | Válida? |
 | ------- | -------------- | ------- |
-| `aaa`   | `foo`          | :+1:    |
-| `aaa`   | `error`        | :-1:    |
+| `Acadêmico` | `Criado com sucesso` | :+1: |
+| `Acadêmico` | `Essa tag já existe` | :-1: |
+| `Uma tag desnecessariamente gigante` | `erro: Tag muito longa` | :-1: |
+| `C#` | `Criado com sucesso` | :+1: |
+|  | `a tag não pode estar vazia` | :-1: |
+| `C` | `Criado com sucesso` | :+1: |
+| `000000000000000000000000000000` | `Criado com sucesso` | :+1: |
+| `@#$%[]\`` | `Criado com sucesso` | :+1: |
+
 
 ### Atribuição automática das tags para eventos
 #### Condições
@@ -222,5 +229,3 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
-
-
