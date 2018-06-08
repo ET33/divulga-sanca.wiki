@@ -1,4 +1,4 @@
-> **1**.  Identificação
+ **1**.  Identificação 
 
     1. Nome: DivulgaSanca
 
@@ -8,7 +8,7 @@
 
 
 
-> **2**.  Introdução
+ **2**.  Introdução
 
     4.  O objetivo do programa é ajudar os novos estudantes a se familiarizar com o novo ambiente e poder facilmente encontrar seu evento de preferência e de forma prática, tanto com o aplicativo web como o mobile.
 
@@ -18,7 +18,7 @@
 
 
 
-> **3**. Matriz de Risco
+ **3**. Matriz de Risco
 
 	
 
@@ -73,7 +73,7 @@
 
 
 
-> **4**.  Organização do Projeto
+ **4**.  Organização do Projeto
 
     6.  **Cronograma**:
 
@@ -101,7 +101,7 @@ Os sprints serão divididos em ordem de dependência, de acordo com as estórias
 
 
 
-> **5**.  Conclusão
+ **5**.  Conclusão
 
     8. **Recursos utilizados**: para o web scraping, será utilizado do lado do servidor um script em Python 3 com a biblioteca BeautifulSoup 4 para o processamento e análise do HTML fonte. Funcionalidades de autenticação, armazenamento e busca serão implementadas por cima do Firebase. Outras funcionalidades relacionadas ao front-end serão implementadas com ferramentas tradicionais de desenvolvimento web: Javascript, CSS e HTML puros. Para o controle de versão e organização dos artefatos gerados pelo uso do método ágil, será utilizado principalmente o Github como ferramenta centralizadora do projeto. Para a portabilidade do projeto e controle das suas dependências será utilizado Docker.
 
