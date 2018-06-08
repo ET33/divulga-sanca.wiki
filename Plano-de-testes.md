@@ -21,20 +21,20 @@ _Cronograma de atividades (descrição dos passos que serão realizados na condu
 
 Sempre que uma funcionalidade for terminada, ela deve entrar na fase de testes, onde então será avaliada por algum outro integrante da equipe, que não tenha feito parte do desenvolvimento (dessa funcionalidade).
 A linha para teste deverá ser a seguinte:
-1. Criar um Pull Request, descrevendo e destacando: "O que é a funcionalidade?", "Pra que ela serve?" e "Para quem ela foi feita? (usuário, desenvolvedor, ...)".
-2. Descreva como utilizar a sua funcionalidade e o que ela deveria fazer.
-3. Identifique o revisor da funcionalidade.
+- Criar um Pull Request, descrevendo e destacando: "O que é a funcionalidade?", "Pra que ela serve?" e "Para quem ela foi feita? (usuário, desenvolvedor, ...)".
+- Descreva como utilizar a sua funcionalidade e o que ela deveria fazer.
+- Identifique o revisor da funcionalidade.
 
 As funcionalidades a serem testadas:
-- Busca de eventos pelo web scrapper
-- Sistema para criação das tags (não será disponibilizada, inicialmente)
-- Atribuição automática das tags para eventos
-- Armazenamento de dados do usuário (e-mail e tags relacionadas a ele)
-- Recomendação de eventos baseados em tags do usuário
-- Integração com Google Calendar ao demonstrar interesse num evento
-- Notificação dos eventos de interesse por proximidade de data (ou isso ou G. Calendar)
-- Popularidade de eventos
-- Avaliações de eventos
+1. Busca de eventos pelo web scrapper
+2. Sistema para criação das tags (não será disponibilizada, inicialmente)
+3. Atribuição automática das tags para eventos
+4. Armazenamento de dados do usuário (e-mail e tags relacionadas a ele)
+5. Recomendação de eventos baseados em tags do usuário
+6. Integração com Google Calendar ao demonstrar interesse num evento
+7. Notificação dos eventos de interesse por proximidade de data (ou isso ou G. Calendar)
+8. Popularidade de eventos
+9. Avaliações de eventos
 
 ## Projeto de casos de teste
 Casos de uso considerados
