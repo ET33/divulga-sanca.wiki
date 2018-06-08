@@ -50,9 +50,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Sistema para criação das tags
 #### Condições
@@ -62,9 +63,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | unicidade            | nome único      | nome repetido     |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Atribuição automática das tags para eventos
 #### Condições
@@ -74,9 +76,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Armazenamento de dados do usuário
 #### Condições
@@ -86,9 +89,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
@@ -98,9 +102,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
@@ -158,9 +163,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Sistema para criação das tags
 #### Condições
@@ -170,9 +176,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | unicidade            | nome único      | nome repetido     |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Atribuição automática das tags para eventos
 #### Condições
@@ -182,9 +189,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Armazenamento de dados do usuário
 #### Condições
@@ -194,9 +202,10 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
@@ -206,9 +215,12 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada |
-| ------- | -------------- |
-| `aaa`   | `foo`          |
+| Entrada | Saída Esperada | Válida? |
+| ------- | -------------- | ------- |
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
+
+
