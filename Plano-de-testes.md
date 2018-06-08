@@ -126,5 +126,55 @@ _Obs.: A princípio o ICMC apenas_
 | #workshop, 05/05/2018 | Data inválida          | :-1:    |
 | #show, 10/07/2018     | Tag inválida           | :-1:    |
 
+### Integração com Google Calendar ao demonstrar interesse num evento
+#### Condições
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+|                      |                 |                   |
+|                      |                 |                   |
+#### Casos de teste
+| Entrada               | Saída Esperada         | Válida? |
+| --------------------- | ---------------------- | ------- |
+|                       |                        | :+1:    |
+|                       |                        | :-1:    |
+|                       |                        | :-1:    |
+### Notificação dos eventos de interesse por proximidade de data (ou isso ou G. Calendar)
+#### Condições
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+|                      |                 |                   |
+|                      |                 |                   |
+#### Casos de teste
+| Entrada               | Saída Esperada         | Válida? |
+| --------------------- | ---------------------- | ------- |
+|                       |                        | :+1:    |
+|                       |                        | :-1:    |
+|                       |                        | :-1:    |
+### Popularidade de eventos
+#### Condições
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+|                      |                 |                   |
+|                      |                 |                   |
+#### Casos de teste
+| Entrada               | Saída Esperada         | Válida? |
+| --------------------- | ---------------------- | ------- |
+|                       |                        | :+1:    |
+|                       |                        | :-1:    |
+|                       |                        | :-1:    |
+
+### Avaliações de eventos
+#### Condições
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+|                      |                 |                   |
+|                      |                 |                   |
+#### Casos de teste
+| Entrada               | Saída Esperada         | Válida? |
+| --------------------- | ---------------------- | ------- |
+|                       |                        | :+1:    |
+|                       |                        | :-1:    |
+|                       |                        | :-1:    |
+
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
