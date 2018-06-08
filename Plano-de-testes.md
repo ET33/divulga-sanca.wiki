@@ -94,16 +94,23 @@ _Obs.: A princípio o ICMC apenas_
 
 ### Armazenamento de dados do usuário
 #### Condições
-| Condições de entrada | Classes válidas | Classes inválidas |
-| -------------------- | --------------- | ----------------- |
-| aaa                  | as              | assad             |
-| aaa                  | as              | assad             |
-
+| Condições de entrada            | Classes válidas                                   | Classes inválidas            |
+| ------------------------------- | ------------------------------------------------- | ---------------------------- |
+| Nome completo do usuário        | String S com tamanho max = 20  e não vazia.       | S > 20 ou S = 0              |
+| Username do usuário             | String S com tamanho max = 10, não vazia e único  | S > 10  ou S = 0 ou existente|  
+| Conjunto T de no mínimo 3 tags  | T >= 3                                            | T < 3                        |
+| Email do usuário                | Respeita o formato F de email e único             | F inválido ou existente      |
+   
 #### Casos de teste
-| Entrada | Saída Esperada | Válida? |
-| ------- | -------------- | ------- |
-| `aaa`   | `foo`          | :+1:    |
-| `aaa`   | `error`        | :-1:    |
+| Entrada                                                                  | Saída Esperada            | Válida? |
+| ----------------------------------------------------------------------   | ------------------------- | ------- |
+| Aline Makambo, alineM@, #workshop,#palestra,#hackathon, alineM@gmail.com |  Cadastrado com sucesso!  | :+1:    |                                
+| Alina Makambo, alineM@, #workshop,#gamenight,#maratona, alinaM@gmail.com |  Username existente!      | :-1:    |                                                         | Aline Makasi, alMak@, #workshop,#gamenight,#maratona, alineM@gmail.com   |  Email existente          | :-1:    |
+| AlphaKengeYakoYimoko, alphino, #workshop,#gamenight,#maratona, alph@gmail.com | Tam do nome > 20 | :-1:   |
+| ,bakambo05, #workshop,#palestra,#hackathon, bakamb@gmail.com | Nome vazio | :-1: |
+| Bakambo, , #workshop,#palestra,#hackathon, bakamb@gmail.com | Username vazio | :-1: |
+| Bakambo, bakambo05 , ##workshop,#hackathon, bakamb@gmail.com | Número de tags < 3 | :-1: |
+| Mamado Bieno, mamabieo, #workshop,#palestra,#hackathon, mamado.gmail | Email inválido | :-1: |
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
