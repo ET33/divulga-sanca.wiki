@@ -1,22 +1,22 @@
-1.  Identificação
+> **1.  Identificação**
 
-    1. Nome: DivulgaSanca
+1. Nome: DivulgaSanca
 
-    2. Equipe: Gabriel Cyrillo, Edylson, Rodrigo, André Seiti, Josué, Matheus Bernardes.
+2. Equipe: Gabriel Cyrillo, Edylson, Rodrigo, André Seiti, Josué, Matheus Bernardes.
 
-    3. Data de Criação: 05/06/2018
+3. Data de Criação: 05/06/2018
 
-2.  Introdução
+> **2.  Introdução**
 
-    4.  O objetivo do programa é ajudar os novos estudantes a se familiarizar com o novo ambiente e poder facilmente encontrar seu evento de preferência e de forma prática, tanto com o aplicativo web como o mobile.
+1.  O objetivo do programa é ajudar os novos estudantes a se familiarizar com o novo ambiente e poder facilmente encontrar seu evento de preferência e de forma prática, tanto com o aplicativo web como o mobile.
 
-    5.  O projeto tem como objetivo criar uma plataforma, onde o usuário será capaz de pesquisar por eventos de sua preferência. O produto contará com um sistema de tags, o qual os eventos da busca serão relacionados. O usuário terá uma página de perfil com suas respectivas tags, e poderá alterar as configurações de suas preferências. 
+2.  O projeto tem como objetivo criar uma plataforma, onde o usuário será capaz de pesquisar por eventos de sua preferência. O produto contará com um sistema de tags, o qual os eventos da busca serão relacionados. O usuário terá uma página de perfil com suas respectivas tags, e poderá alterar as configurações de suas preferências. 
 
    Haverá também uma página de busca personalizadas, podendo buscar por data, local, por tags, entre outros. Os eventos poderão ser relacionados a atividades da USP, atividades extracurriculares e festas, entre outros. Também irá atender aquelas pessoas que estão a procura de um evento com maior praticidade (com o sistema de tags). 
 
    São muitos eventos ocorrendo em datas distintas, e nem todos estão informados deles, logo o aplicativo se caracteriza principalmente por juntar eventos de plataformas distintas em apenas uma, sendo assim seu principal atrativo. Dessa forma, a comunidade construída por trás desse aplicativo será baseada em pessoas afim de procurar seu evento de preferência com facilidade.
 
-3. Matriz de Risco
+> **3. Matriz de Risco**
 
 	
 
@@ -69,9 +69,9 @@
 </table>
 
 
-4.  Organização do Projeto
+> **4.  Organização do Projeto**
 
-    6.  **Cronograma**:
+**Cronograma**:
 
 Os sprints serão divididos em ordem de dependência, de acordo com as estórias do usuário e seguindo o cronograma estipulado pela matéria.
 
@@ -87,7 +87,7 @@ Os sprints serão divididos em ordem de dependência, de acordo com as estórias
 
 6. Apresentação do projeto final: 06/07
 
-    7. **Organização da Equipe**:
+**Organização da Equipe**:
 
 * PO: Gabriel Cyrillo;
 
@@ -95,10 +95,10 @@ Os sprints serão divididos em ordem de dependência, de acordo com as estórias
 
 * Desenvolvedores: André, Josué, Rodrigo e Matheus;
 
-5.  Conclusão
+> **5.  Conclusão**
 
-    8. **Recursos utilizados**: para o web scraping, será utilizado do lado do servidor um script em Python 3 com a biblioteca BeautifulSoup 4 para o processamento e análise do HTML fonte. Funcionalidades de autenticação, armazenamento e busca serão implementadas por cima do Firebase. Outras funcionalidades relacionadas ao front-end serão implementadas com ferramentas tradicionais de desenvolvimento web: Javascript, CSS e HTML puros. Para o controle de versão e organização dos artefatos gerados pelo uso do método ágil, será utilizado principalmente o Github como ferramenta centralizadora do projeto. Para a portabilidade do projeto e controle das suas dependências será utilizado Docker.
+1. **Recursos utilizados**: para o web scraping, será utilizado do lado do servidor um script em Python 3 com a biblioteca BeautifulSoup 4 para o processamento e análise do HTML fonte. Funcionalidades de autenticação, armazenamento e busca serão implementadas por cima do Firebase. Outras funcionalidades relacionadas ao front-end serão implementadas com ferramentas tradicionais de desenvolvimento web: Javascript, CSS e HTML puros. Para o controle de versão e organização dos artefatos gerados pelo uso do método ágil, será utilizado principalmente o Github como ferramenta centralizadora do projeto. Para a portabilidade do projeto e controle das suas dependências será utilizado Docker.
 
-    9. **Resultados esperados**: É esperado que o projeto esteja de acordo com o escopo previamente estabelecido para os moradores de São Carlos e que estes possam ter amplo acesso aos eventos ocorrendo na cidade. Também é esperado que o site seja acessível e intuitivo, de forma que o seu uso seja simples, direto e de acordo com os objetivos do usuário.
+2. **Resultados esperados**: É esperado que o projeto esteja de acordo com o escopo previamente estabelecido para os moradores de São Carlos e que estes possam ter amplo acesso aos eventos ocorrendo na cidade. Também é esperado que o site seja acessível e intuitivo, de forma que o seu uso seja simples, direto e de acordo com os objetivos do usuário.
 
-    10. **Recursos para monitoramento**: para o acompanhamento das atividades será utilizado as marcações de atividade de cada um dos desenvolvedores no github. Além disso, o mentor da empresa de apoio ao projeto (Bruno, Arquivei) servirá como guia para a detecção e resolução para questões de planejamento e implementação do software.
+3. **Recursos para monitoramento**: para o acompanhamento das atividades será utilizado as marcações de atividade de cada um dos desenvolvedores no github. Além disso, o mentor da empresa de apoio ao projeto (Bruno, Arquivei) servirá como guia para a detecção e resolução para questões de planejamento e implementação do software.
