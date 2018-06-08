@@ -50,7 +50,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Sistema para criação das tags
 #### Condições
@@ -60,7 +62,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | unicidade            | nome único      | nome repetido     |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Atribuição automática das tags para eventos
 #### Condições
@@ -70,7 +74,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Armazenamento de dados do usuário
 #### Condições
@@ -80,7 +86,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
@@ -90,7 +98,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
@@ -148,7 +158,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Sistema para criação das tags
 #### Condições
@@ -158,7 +170,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | unicidade            | nome único      | nome repetido     |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Atribuição automática das tags para eventos
 #### Condições
@@ -168,7 +182,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Armazenamento de dados do usuário
 #### Condições
@@ -178,7 +194,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
@@ -188,9 +206,9 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-`aaa`
+| Entrada | Saída Esperada |
+| ------- | -------------- |
+| `aaa`   | `foo`          |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
-
-
