@@ -17,8 +17,7 @@ O Projeto será considerado sucesso, caso ele cumpra as seguintes funcionalidade
 - [ ] É responsivo para dispositivos móveis
 
 ## Planejamento para realização dos testes
-_Cronograma de atividades (descrição dos passos que serão realizados na condução dos testes) Responsáveis pelos testes_
-
+### Passo a passo para começar a fase de testes
 Sempre que uma funcionalidade for terminada, ela deve entrar na fase de testes, onde então será avaliada por algum outro integrante da equipe, que não tenha feito parte do desenvolvimento (dessa funcionalidade).
 A linha para teste deverá ser a seguinte:
 - Criar um Pull Request, descrevendo e destacando:
@@ -26,9 +25,9 @@ A linha para teste deverá ser a seguinte:
     - "Pra que ela serve?"
     - "Para quem ela foi feita? (usuário, desenvolvedor, ...)"
 - Descreva como utilizar a sua funcionalidade e o que ela deveria fazer.
-- Identifique o revisor (testador) da funcionalidade.
+- Identifique o revisor/testador da funcionalidade.
 
-As funcionalidades a serem testadas:
+### As funcionalidades a serem testadas:
 1. Busca de eventos pelo web scrapper
 2. Sistema para criação das tags (não será disponibilizada, inicialmente)
 3. Atribuição automática das tags para eventos
