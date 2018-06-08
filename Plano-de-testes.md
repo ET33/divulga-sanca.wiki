@@ -80,13 +80,8 @@ _Obs.: A princípio o ICMC apenas_
 
 
 ### Atribuição automática das tags para eventos
-#### Condições
-| Condições de entrada | Classes válidas | Classes inválidas |
-| -------------------- | --------------- | ----------------- |
-| aaa                  | as              | assad             |
-| aaa                  | as              | assad             |
 
-#### Casos de teste
+#### Condições
 | Cenário | Comportamento Esperado |
 | ------- | -------------- |
 | URL sem destino   |  programa inválido |
