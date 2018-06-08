@@ -1,7 +1,7 @@
 ## Identificação
 Projeto: DivulgaSanca
 
-Integrantes: André Seiti Caniza, Edylson Torikai, Gabriel Cyrillo dos Santos Cerqueira, Josué Grace Kabongo Kalala, Matheus Bernardes dos Santos, Rogrido Anes Sena de Araújo
+Integrantes: André Seiti Caniza, Edylson Torikai, Gabriel Cyrillo dos Santos Cerqueira, Josué Grace Kabongo Kalala, Matheus Bernardes dos Santos, Rodrigo Anes Sena de Araújo
 
 Data do documento: 07/06/18
 
