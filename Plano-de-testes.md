@@ -1,4 +1,3 @@
-# Plano de testes
 ## Identificação
 Projeto: DivulgaSanca
 
