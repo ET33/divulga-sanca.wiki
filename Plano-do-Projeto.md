@@ -5,6 +5,9 @@
 2. Equipe: Gabriel Cyrillo, Edylson, Rodrigo, André Seiti, Josué, Matheus Bernardes.
 
 3. Data de Criação: 05/06/2018
+<br />
+<br />
+
 
 > **2.  Introdução**
 
@@ -15,6 +18,10 @@
    Haverá também uma página de busca personalizadas, podendo buscar por data, local, por tags, entre outros. Os eventos poderão ser relacionados a atividades da USP, atividades extracurriculares e festas, entre outros. Também irá atender aquelas pessoas que estão a procura de um evento com maior praticidade (com o sistema de tags). 
 
    São muitos eventos ocorrendo em datas distintas, e nem todos estão informados deles, logo o aplicativo se caracteriza principalmente por juntar eventos de plataformas distintas em apenas uma, sendo assim seu principal atrativo. Dessa forma, a comunidade construída por trás desse aplicativo será baseada em pessoas afim de procurar seu evento de preferência com facilidade.
+<br />
+<br />
+<br />
+
 
 > **3. Matriz de Risco**
 
@@ -67,6 +74,9 @@
     <td>Baixa</td>
   </tr>
 </table>
+<br />
+<br />
+
 
 
 > **4.  Organização do Projeto**
@@ -94,6 +104,9 @@ Os sprints serão divididos em ordem de dependência, de acordo com as estórias
 * Scrum Master: Edylson;
 
 * Desenvolvedores: André, Josué, Rodrigo e Matheus;
+<br />
+<br />
+
 
 > **5.  Conclusão**
 
