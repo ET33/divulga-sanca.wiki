@@ -87,10 +87,11 @@ _Obs.: A princípio o ICMC apenas_
 | aaa                  | as              | assad             |
 
 #### Casos de teste
-| Entrada | Saída Esperada | Válida? |
-| ------- | -------------- | ------- |
-| `aaa`   | `foo`          | :+1:    |
-| `aaa`   | `error`        | :-1:    |
+| Cenário | Comportamento Esperado |
+| ------- | -------------- |
+| URL sem destino   |  programa inválido |
+| URL em "https://www.icmc.usp.br/eventos/"   |  retorna a tag marcada na página |
+| URL de site externo ao icmc   |  percorre o site em busca de palavras chaves e estima a tag |
 
 ### Armazenamento de dados do usuário
 #### Condições
