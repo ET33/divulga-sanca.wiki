@@ -26,7 +26,7 @@ A linha para teste deverá ser a seguinte:
     - "Pra que ela serve?"
     - "Para quem ela foi feita? (usuário, desenvolvedor, ...)"
 - Descreva como utilizar a sua funcionalidade e o que ela deveria fazer.
-- Identifique o revisor da funcionalidade.
+- Identifique o revisor (testador) da funcionalidade.
 
 As funcionalidades a serem testadas:
 1. Busca de eventos pelo web scrapper
