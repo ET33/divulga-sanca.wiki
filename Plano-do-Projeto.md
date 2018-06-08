@@ -11,13 +11,11 @@
 
 > **2.  Introdução**
 
-1.  O objetivo do programa é ajudar os novos estudantes a se familiarizar com o novo ambiente e poder facilmente encontrar seu evento de preferência e de forma prática, tanto com o aplicativo web como o mobile.
+1.  &nbsp;&nbsp;&nbsp;O objetivo do programa é ajudar os novos estudantes a se familiarizar com o novo ambiente e poder facilmente encontrar seu evento de preferência e de forma prática, tanto com o aplicativo web como o mobile.
 
-2.  O projeto tem como objetivo criar uma plataforma, onde o usuário será capaz de pesquisar por eventos de sua preferência. O produto contará com um sistema de tags, o qual os eventos da busca serão relacionados. O usuário terá uma página de perfil com suas respectivas tags, e poderá alterar as configurações de suas preferências. 
-
-   Haverá também uma página de busca personalizadas, podendo buscar por data, local, por tags, entre outros. Os eventos poderão ser relacionados a atividades da USP, atividades extracurriculares e festas, entre outros. Também irá atender aquelas pessoas que estão a procura de um evento com maior praticidade (com o sistema de tags). 
-
-   São muitos eventos ocorrendo em datas distintas, e nem todos estão informados deles, logo o aplicativo se caracteriza principalmente por juntar eventos de plataformas distintas em apenas uma, sendo assim seu principal atrativo. Dessa forma, a comunidade construída por trás desse aplicativo será baseada em pessoas afim de procurar seu evento de preferência com facilidade.
+2.  &nbsp;&nbsp;&nbsp;O projeto tem como objetivo criar uma plataforma, onde o usuário será capaz de pesquisar por eventos de sua preferência. O produto contará com um sistema de tags, o qual os eventos da busca serão relacionados. O usuário terá uma página de perfil com suas respectivas tags, e poderá alterar as configurações de suas preferências. <br />
+&nbsp;&nbsp;&nbsp;Haverá também uma página de busca personalizadas, podendo buscar por data, local, por tags, entre outros. Os eventos poderão ser relacionados a atividades da USP, atividades extracurriculares e festas, entre outros. Também irá atender aquelas pessoas que estão a procura de um evento com maior praticidade (com o sistema de tags). <br />
+&nbsp;&nbsp;&nbsp;São muitos eventos ocorrendo em datas distintas, e nem todos estão informados deles, logo o aplicativo se caracteriza principalmente por juntar eventos de plataformas distintas em apenas uma, sendo assim seu principal atrativo. Dessa forma, a comunidade construída por trás desse aplicativo será baseada em pessoas afim de procurar seu evento de preferência com facilidade.
 <br />
 <br />
 <br />
