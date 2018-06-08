@@ -96,16 +96,17 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
-| Condições de entrada | Classes válidas | Classes inválidas |
-| -------------------- | --------------- | ----------------- |
-| aaa                  | as              | assad             |
-| aaa                  | as              | assad             |
+| Condições de entrada           | Classes válidas                                | Classes inválidas          |
+| ------------------------------ | ---------------------------------------------- | -------------------------- |
+| Tag do evento recomendado      |  Tag pertence ao conjunto de tags T do usuário | Tag não pertence a T       |
+| Data do evento                 |  Data do evento maior ou igual a data atual D  | Data do evento menor a D   | 
 
 #### Casos de teste
-| Entrada | Saída Esperada | Válida? |
-| ------- | -------------- | ------- |
-| `aaa`   | `foo`          | :+1:    |
-| `aaa`   | `error`        | :-1:    |
+| Entrada               | Saída Esperada         | Válida? |
+| --------------------- | ---------------------- | ------- |
+| #palestra, 10/06/2018 |  Válido                | :+1:    |
+| #workshop, 05/05/2018 | Data inválida          | :-1:    |
+|#show, 10/07/2018      | Tag inválida           | :-1:    |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
@@ -178,15 +179,8 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 #### Casos de teste
 | Entrada | Saída Esperada | Válida? |
 | ------- | -------------- | ------- |
-| `Acadêmico` | `Criado com sucesso` | :+1: |
-| `Acadêmico` | `Essa tag já existe` | :-1: |
-| `Uma tag desnecessariamente gigante` | `erro: Tag muito longa` | :-1: |
-| `C#` | `Criado com sucesso` | :+1: |
-|  | `a tag não pode estar vazia` | :-1: |
-| `C` | `Criado com sucesso` | :+1: |
-| `000000000000000000000000000000` | `Criado com sucesso` | :+1: |
-| `@#$%[]\`` | `Criado com sucesso` | :+1: |
-
+| `aaa`   | `foo`          | :+1:    |
+| `aaa`   | `error`        | :-1:    |
 
 ### Atribuição automática das tags para eventos
 #### Condições
@@ -229,3 +223,5 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
+
+
