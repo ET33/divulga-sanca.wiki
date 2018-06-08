@@ -21,7 +21,10 @@ _Cronograma de atividades (descrição dos passos que serão realizados na condu
 
 Sempre que uma funcionalidade for terminada, ela deve entrar na fase de testes, onde então será avaliada por algum outro integrante da equipe, que não tenha feito parte do desenvolvimento (dessa funcionalidade).
 A linha para teste deverá ser a seguinte:
-- Criar um Pull Request, descrevendo e destacando: "O que é a funcionalidade?", "Pra que ela serve?" e "Para quem ela foi feita? (usuário, desenvolvedor, ...)".
+- Criar um Pull Request, descrevendo e destacando:
+    - "O que é a funcionalidade?"
+    - "Pra que ela serve?"
+    - "Para quem ela foi feita? (usuário, desenvolvedor, ...)"
 - Descreva como utilizar a sua funcionalidade e o que ela deveria fazer.
 - Identifique o revisor da funcionalidade.
 
