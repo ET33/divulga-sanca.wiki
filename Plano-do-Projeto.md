@@ -18,7 +18,6 @@
 &nbsp;&nbsp;&nbsp;São muitos eventos ocorrendo em datas distintas, e nem todos estão informados deles, logo o aplicativo se caracteriza principalmente por juntar eventos de plataformas distintas em apenas uma, sendo assim seu principal atrativo. Dessa forma, a comunidade construída por trás desse aplicativo será baseada em pessoas afim de procurar seu evento de preferência com facilidade.
 <br />
 <br />
-<br />
 
 
 > **3. Matriz de Risco**
