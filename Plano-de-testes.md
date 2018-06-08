@@ -38,7 +38,41 @@ As funcionalidades a serem testadas:
 
 ## Projeto de casos de teste
 Casos de uso considerados
-Geração de casos de teste (utilizar as técnicas de Particionamento em Classes de Equivalência e Análise do Valor Limite) 
+Geração de casos de teste (utilizar as técnicas de Particionamento em Classes de Equivalência e Análise do Valor Limite)
+
+### Busca de eventos pelo web scrapper
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+| aaa                  | as              | assad             |
+| aaa                  | as              | assad             |
+
+
+### Sistema para criação das tags
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+| aaa                  | as              | assad             |
+| aaa                  | as              | assad             |
+
+
+### Atribuição automática das tags para eventos
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+| aaa                  | as              | assad             |
+| aaa                  | as              | assad             |
+
+
+### Armazenamento de dados do usuário
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+| aaa                  | as              | assad             |
+| aaa                  | as              | assad             |
+
+
+### Recomendação de eventos baseados em tags do usuário
+| Condições de entrada | Classes válidas | Classes inválidas |
+| -------------------- | --------------- | ----------------- |
+| aaa                  | as              | assad             |
+| aaa                  | as              | assad             |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
