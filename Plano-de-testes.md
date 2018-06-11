@@ -123,29 +123,38 @@ _Obs.: A princípio o ICMC apenas_
 | #show, 10/07/2018     | Tag inválida           | :-1:    |
 
 ### Integração com Google Calendar ao demonstrar interesse num evento
+As datas dos eventos nos quais o usuário planejou ir são integradas com Google Calendar do usuário se ele tiver.
+ 
 #### Condições
 | Condições de entrada | Classes válidas | Classes inválidas |
 | -------------------- | --------------- | ----------------- |
-|                      |                 |                   |
-|                      |                 |                   |
+| Data D e hora H do evento interessado                     |    D > data atual           |  D < data atual      |
 #### Casos de teste
+Considerando a data atual = 11/06/18.
+
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-|                       |                        | :+1:    |
-|                       |                        | :-1:    |
-|                       |                        | :-1:    |
+| 10/06/18                      |  D ultrapassada                      | :-1:    |
+| 15/06/18                      |  Integrado                      | :+1:    |
+
 ### Notificação dos eventos de interesse por proximidade de data (ou isso ou G. Calendar)
+Quando  a data de um evento no qual um usuário se interessou em ir está próxima, ele recebe uma notificação por e-mail/notificação relembrando-o. A proximidade do evento é definida pelo o usuário.
+
 #### Condições
 | Condições de entrada | Classes válidas | Classes inválidas |
 | -------------------- | --------------- | ----------------- |
-|                      |                 |                   |
-|                      |                 |                   |
+| Data do evento   DE                  | DE = DA + P                 | DE != DA + P                  |
+| Data atual      DA               |   DA = data do sistema              |  DA != data do sistema                 |
+| Proximidade P (em dias) | P >= 1 | P < 1 |
+
 #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-|                       |                        | :+1:    |
-|                       |                        | :-1:    |
-|                       |                        | :-1:    |
+| DE = 10/07/18, DA = 11/06/18, P = 1                      |  Evento ultrapassado                      | :-1:    |
+| DE = 11/06/18, DA = 10/06/18, P = 1                      | Notifica                       | :+1:    |
+| DE = 11/06/18, DA = 10/06/18, P = 2                      | Notificou há 1 dia                       | :+1:    |
+| DE = 15/06/18, DA = 10/06/18, P = 2 | Não notifica | :+1: |
+
 ### Popularidade de eventos
 Cada evento uma quantificação dos usuários interessados. Os mais populares seriam recomendados aos usuários do site por notificação/por e-mail. O evento é classificado como não popular, popular e bastante popular.
 
