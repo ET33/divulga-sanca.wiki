@@ -147,17 +147,19 @@ _Obs.: A princípio o ICMC apenas_
 |                       |                        | :-1:    |
 |                       |                        | :-1:    |
 ### Popularidade de eventos
+Cada evento uma quantificação dos usuários interessados. Os mais populares seriam recomendados aos usuários do site por notificação/por e-mail. O evento é classificado como não popular, popular e bastante popular.
+
 #### Condições
 | Condições de entrada | Classes válidas | Classes inválidas |
 | -------------------- | --------------- | ----------------- |
-|                      |                 |                   |
-|                      |                 |                   |
+| No N de interessados                    | N >= 10                |    N < 10               |
 #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-|                       |                        | :+1:    |
-|                       |                        | :-1:    |
-|                       |                        | :-1:    |
+|    N = 5                   |   Não popular                     | :+1:    |
+|    N = 0                   |   Não popular                     | :+1:    |
+|    N = 10                   | Popular                       | :+1:    |
+| N = 20 | Bastante popular | :+1:|
 
 ### Avaliações de eventos
 #### Condições
