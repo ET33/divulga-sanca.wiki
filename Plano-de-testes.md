@@ -161,16 +161,18 @@ _Obs.: A princípio o ICMC apenas_
 
 ### Avaliações de eventos
 #### Condições
+A avaliação será feita via a interface interface gráfica. O usuário poderá estrelas para o evento indo de ruim até excelente.
+
 | Condições de entrada | Classes válidas | Classes inválidas |
 | -------------------- | --------------- | ----------------- |
-|                      |                 |                   |
-|                      |                 |                   |
+| Estrelas             | No de estrelas entre 0 e 5 |  No estrelas fora do intervalo de 1 a 5 |                 
+   
 #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-|                       |                        | :+1:    |
-|                       |                        | :-1:    |
-|                       |                        | :-1:    |
+| :star:                      | Não há saída                        | :+1:    |
+| :star::star::star::star:                      |  Não há saída                      | :+1:    |
+|                       | Não há saída                       | :+1:    |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
