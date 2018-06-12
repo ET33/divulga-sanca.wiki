@@ -46,12 +46,17 @@ Geração de casos de teste (utilizar as técnicas de Particionamento em Classes
 #### Condições
 O Web Scraper deverá fazer uma varredura de eventos divulgados pelo sites institucionais do campus USP - São Carlos
 
-_Obs.: A princípio o ICMC apenas_
+_Obs.: A princípio o ICMC + Facebook, apenas_
 
 1. Deve ser dado um link de uma página de eventos (listagem dos eventos)
 2. O Web Scraper fará uma varredura, acessando os sites dos eventos listados
 3. Irá classificar as tags de acordo com as funções do link original
-4. 
+4. O Web Scraper irá gerar um JSON contendo as informações relevantes:
+    - Título
+    - Descrição
+    - Data
+    - Local
+    - Tags (classificado por ele)
 
 #### Casos de teste
 | Entrada | Saída Esperada | Válida? |
@@ -76,7 +81,7 @@ _Obs.: A princípio o ICMC apenas_
 |  | `a tag não pode estar vazia` | :-1: |
 | `C` | `Criado com sucesso` | :+1: |
 | `000000000000000000000000000000` | `Criado com sucesso` | :+1: |
-| `@#$%[]\`` | `Criado com sucesso` | :+1: |
+| `@#$%[]\` | `Criado com sucesso` | :+1: |
 
 
 ### Atribuição automática das tags para eventos
