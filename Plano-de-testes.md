@@ -59,29 +59,29 @@ _Obs.: A princípio o ICMC + Facebook, apenas_
     - Tags (classificado por ele)
 
 #### Casos de teste
-| Entrada | Saída Esperada | Válida? |
-| ------- | -------------- | ------- |
-| `aaa`   | `foo`          | :+1:    |
-| `aaa`   | `error`        | :-1:    |
+| Entrada | Saída Esperada | Válida?            |
+| ------- | -------------- | ------------------ |
+| `aaa`   | `foo`          | :heavy_check_mark: |
+| `aaa`   | `error`        | :x:                |
 
 ### Sistema para criação das tags
 #### Condições
-| Condições de entrada | Classes válidas | Classes inválidas |
-| -------------------- | --------------- | ----------------- |
-| comprimento do nome C| `0 < C < 30`    | `C = 0` `C > 30`  |
-| unicidade            | nome único      | nome repetido     |
+| Condições de entrada  | Classes válidas | Classes inválidas |
+| --------------------- | --------------- | ----------------- |
+| comprimento do nome C | `0 < C < 30`    | `C = 0` `C > 30`  |
+| unicidade             | nome único      | nome repetido     |
 
 #### Casos de teste
-| Entrada | Saída Esperada | Válida? |
-| ------- | -------------- | ------- |
-| `Acadêmico` | `Criado com sucesso` | :+1: |
-| `Acadêmico` | `Essa tag já existe` | :-1: |
-| `Uma tag desnecessariamente gigante` | `erro: Tag muito longa` | :-1: |
-| `C#` | `Criado com sucesso` | :+1: |
-|  | `a tag não pode estar vazia` | :-1: |
-| `C` | `Criado com sucesso` | :+1: |
-| `000000000000000000000000000000` | `Criado com sucesso` | :+1: |
-| `@#$%[]\` | `Criado com sucesso` | :+1: |
+| Entrada                              | Saída Esperada               | Válida?            |
+| ------------------------------------ | ---------------------------- | ------------------ |
+| `Acadêmico`                          | `Criado com sucesso`         | :heavy_check_mark: |
+| `Acadêmico`                          | `Essa tag já existe`         | :x:                |
+| `Uma tag desnecessariamente gigante` | `erro: Tag muito longa`      | :x:                |
+| `C#`                                 | `Criado com sucesso`         | :heavy_check_mark: |
+| ``                                   | `a tag não pode estar vazia` | :x:                |
+| `C`                                  | `Criado com sucesso`         | :heavy_check_mark: |
+| `000000000000000000000000000000`     | `Criado com sucesso`         | :heavy_check_mark: |
+| `@#$%[]\`                            | `Criado com sucesso`         | :heavy_check_mark: |
 
 
 ### Atribuição automática das tags para eventos
@@ -105,13 +105,13 @@ _Obs.: A princípio o ICMC + Facebook, apenas_
 #### Casos de teste
 | Entrada                                                                  | Saída Esperada            | Válida? |
 | ----------------------------------------------------------------------   | ------------------------- | ------- |
-| Aline Makambo, alineM@, #workshop,#palestra,#hackathon, alineM@gmail.com |  Cadastrado com sucesso!  | :+1:    |                                
-| Alina Makambo, alineM@, #workshop,#gamenight,#maratona, alinaM@gmail.com |  Username existente!      | :-1:    |                                                         | Aline Makasi, alMak@, #workshop,#gamenight,#maratona, alineM@gmail.com   |  Email existente          | :-1:    |
-| AlphaKengeYakoYimoko, alphino, #workshop,#gamenight,#maratona, alph@gmail.com | Tam do nome > 20 | :-1:   |
-| ,bakambo05, #workshop,#palestra,#hackathon, bakamb@gmail.com | Nome vazio | :-1: |
-| Bakambo, , #workshop,#palestra,#hackathon, bakamb@gmail.com | Username vazio | :-1: |
-| Bakambo, bakambo05 , ##workshop,#hackathon, bakamb@gmail.com | Número de tags < 3 | :-1: |
-| Mamado Bieno, mamabieo, #workshop,#palestra,#hackathon, mamado.gmail | Email inválido | :-1: |
+| Aline Makambo, alineM@, #workshop,#palestra,#hackathon, alineM@gmail.com |  Cadastrado com sucesso!  | :heavy_check_mark:    |                                
+| Alina Makambo, alineM@, #workshop,#gamenight,#maratona, alinaM@gmail.com |  Username existente!      | :x:    |                                                         | Aline Makasi, alMak@, #workshop,#gamenight,#maratona, alineM@gmail.com   |  Email existente          | :x:    |
+| AlphaKengeYakoYimoko, alphino, #workshop,#gamenight,#maratona, alph@gmail.com | Tam do nome > 20 | :x:   |
+| ,bakambo05, #workshop,#palestra,#hackathon, bakamb@gmail.com | Nome vazio | :x: |
+| Bakambo, , #workshop,#palestra,#hackathon, bakamb@gmail.com | Username vazio | :x: |
+| Bakambo, bakambo05 , ##workshop,#hackathon, bakamb@gmail.com | Número de tags < 3 | :x: |
+| Mamado Bieno, mamabieo, #workshop,#palestra,#hackathon, mamado.gmail | Email inválido | :x: |
 
 ### Recomendação de eventos baseados em tags do usuário
 #### Condições
@@ -123,9 +123,9 @@ _Obs.: A princípio o ICMC + Facebook, apenas_
  #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-| #palestra, 10/06/2018 |  Válido                | :+1:    |
-| #workshop, 05/05/2018 | Data inválida          | :-1:    |
-| #show, 10/07/2018     | Tag inválida           | :-1:    |
+| #palestra, 10/06/2018 |  Válido                | :heavy_check_mark:    |
+| #workshop, 05/05/2018 | Data inválida          | :x:    |
+| #show, 10/07/2018     | Tag inválida           | :x:    |
 
 ### Integração com Google Calendar ao demonstrar interesse num evento
 As datas dos eventos nos quais o usuário planejou ir são integradas com Google Calendar do usuário se ele tiver.
@@ -139,8 +139,8 @@ Considerando a data atual = 11/06/18.
 
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-| 10/06/18                      |  D ultrapassada                      | :-1:    |
-| 15/06/18                      |  Integrado                      | :+1:    |
+| 10/06/18                      |  D ultrapassada                      | :x:    |
+| 15/06/18                      |  Integrado                      | :heavy_check_mark:    |
 
 ### Notificação dos eventos de interesse por proximidade de data (ou isso ou G. Calendar)
 Quando  a data de um evento no qual um usuário se interessou em ir está próxima, ele recebe uma notificação por e-mail/notificação relembrando-o. A proximidade do evento é definida pelo o usuário.
@@ -155,10 +155,10 @@ Quando  a data de um evento no qual um usuário se interessou em ir está próxi
 #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-| DE = 10/07/18, DA = 11/06/18, P = 1                      |  Evento ultrapassado                      | :-1:    |
-| DE = 11/06/18, DA = 10/06/18, P = 1                      | Notifica                       | :+1:    |
-| DE = 11/06/18, DA = 10/06/18, P = 2                      | Notificou há 1 dia                       | :+1:    |
-| DE = 15/06/18, DA = 10/06/18, P = 2 | Não notifica | :+1: |
+| DE = 10/07/18, DA = 11/06/18, P = 1                      |  Evento ultrapassado                      | :x:    |
+| DE = 11/06/18, DA = 10/06/18, P = 1                      | Notifica                       | :heavy_check_mark:    |
+| DE = 11/06/18, DA = 10/06/18, P = 2                      | Notificou há 1 dia                       | :heavy_check_mark:    |
+| DE = 15/06/18, DA = 10/06/18, P = 2 | Não notifica | :heavy_check_mark: |
 
 ### Popularidade de eventos
 Cada evento uma quantificação dos usuários interessados. Os mais populares seriam recomendados aos usuários do site por notificação/por e-mail. O evento é classificado como não popular, popular e bastante popular.
@@ -170,10 +170,10 @@ Cada evento uma quantificação dos usuários interessados. Os mais populares se
 #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-|    N = 5                   |   Não popular                     | :+1:    |
-|    N = 0                   |   Não popular                     | :+1:    |
-|    N = 10                   | Popular                       | :+1:    |
-| N = 20 | Bastante popular | :+1:|
+|    N = 5                   |   Não popular                     | :heavy_check_mark:    |
+|    N = 0                   |   Não popular                     | :heavy_check_mark:    |
+|    N = 10                   | Popular                       | :heavy_check_mark:    |
+| N = 20 | Bastante popular | :heavy_check_mark:|
 
 ### Avaliações de eventos
 #### Condições
@@ -186,9 +186,9 @@ A avaliação será feita via a interface interface gráfica. O usuário poderá
 #### Casos de teste
 | Entrada               | Saída Esperada         | Válida? |
 | --------------------- | ---------------------- | ------- |
-| :star:                      | Não há saída                        | :+1:    |
-| :star::star::star::star:                      |  Não há saída                      | :+1:    |
-|                       | Não há saída                       | :+1:    |
+| :star:                      | Não há saída                        | :heavy_check_mark:    |
+| :star::star::star::star:                      |  Não há saída                      | :heavy_check_mark:    |
+|                       | Não há saída                       | :heavy_check_mark:    |
 
 ## Conclusão
 Utilização de planilhas para monitoramento dos testes, ou possivelmente [Katalon](https://www.katalon.com)
